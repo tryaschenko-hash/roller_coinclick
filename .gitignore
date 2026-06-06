@@ -1,0 +1,6 @@
+__pycache__/
+.idea/
+screen/
+*.png
+*.mp4
+*.txt
